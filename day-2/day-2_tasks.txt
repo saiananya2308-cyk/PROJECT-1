@@ -1,0 +1,6 @@
+creating a directory
+listing the directories
+details of the directory
+opening a text page
+getting the output
+

@@ -1,0 +1,7 @@
+AGENDA 
+SDLC
+History of SDLC
+Linux Cloud
+Standalone to containers
+types of cloud services
+

@@ -1,0 +1,5 @@
+cloud is a platform where vm created
+in azzure vm 
+in google gce
+in aws a vm is ec2
+aws has its own linux
